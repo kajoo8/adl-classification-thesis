@@ -30,3 +30,7 @@ To run the notebooks and scripts, the following environment is recommended:
   - `matplotlib`
   - `seaborn`
   - `tensorflow`
+  - `scipy`
+  - `joblib`
+  - `xgboost`
+  - `mlflow`
